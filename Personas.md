@@ -1,7 +1,7 @@
 beecam personas are:
 
 ### Bakiza
-![Bakiza](../images/Bakiza.png)
+![Bakiza](images/Bakiza.png)
 
 #### Details
 Bakiza is a wife and the mother of two children. Currently she lives in Cairo, Egypt.
