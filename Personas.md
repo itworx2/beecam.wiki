@@ -1,4 +1,7 @@
 beecam personas are:
+* [Bakiza](#bakiza)
+* [Gom3a](#gom3a)
+* [Samir](#samir)
 
 ### Bakiza
 ![Bakiza](images/Bakiza.png)
@@ -23,3 +26,10 @@ Gom3a is fond with high-tech and happen to be a friend of [Samir](#samir). He li
 He wants to participate as much as he can in social media activities; sharing news and verifying them. So, he will help [Samir](#samir) validate published prices on beecam.
 
 ### Samir
+![Samir](images/Samir.png)
+
+#### Details
+Samir graduated this year from Computer And Information Science, Ain Shams University. He just got his first job as Online Content Manager at [ITWorx](http://www.itworx.com/).
+
+#### Goal
+His daily task is to keep beecam content valid and rich. Chating his new position with his friend [Gom3a](#Gom3a), [Gom3a](#Gom3a) offered help.
