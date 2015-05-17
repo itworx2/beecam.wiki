@@ -1,10 +1,10 @@
 # TOC
 1. [E-001 Search Best Price](#e-001-search-best-price)
   1. [S-001 Select Search Area](#s-001-select-search-area)
-  2. [S-002 Find all Product by Name in Selected Search Area](s-002-find-all-product-by-name-in-selected-search-area)
-  3. [S-003 Select a Product by Name in Selected Search Area](s-003-select-a-product-by-name-in-selected-search-area)
-  4. [S-004 Select a Product by Barcode in Selected Search Area](s-004-select-a-product-by-barcode-in-selected-search-area)
-  5. [S-005 View Store Location of Selected Product](s-005-view-store-location-of-selected-product)
+  2. [S-002 Find all Product by Name in Selected Search Area](#s-002-find-all-product-by-name-in-selected-search-area)
+  3. [S-003 Select a Product by Name in Selected Search Area](#s-003-select-a-product-by-name-in-selected-search-area)
+  4. [S-004 Select a Product by Barcode in Selected Search Area](#s-004-select-a-product-by-barcode-in-selected-search-area)
+  5. [S-005 View Store Location of Selected Product](#s-005-view-store-location-of-selected-product)
 2. [E-002 Submit a Price](#e-002-submit-a-price)
 3. [E-003 Verify a Price](#e-003-verify-a-price)
 
