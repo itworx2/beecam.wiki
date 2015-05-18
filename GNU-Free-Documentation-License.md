@@ -1,14 +1,12 @@
+# GNU Free Documentation License
+_Version 1.3, 3 November 2008_
+_Copyright (C) 2000, 2001, 2002, 2007, 2008 Free Software Foundation, Inc.
+     &lt;http://fsf.org/&gt;_
 
-                GNU Free Documentation License
-                 Version 1.3, 3 November 2008
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
 
-
- Copyright (C) 2000, 2001, 2002, 2007, 2008 Free Software Foundation, Inc.
-     <http://fsf.org/>
- Everyone is permitted to copy and distribute verbatim copies
- of this license document, but changing it is not allowed.
-
-0. PREAMBLE
+### 0. PREAMBLE
 
 The purpose of this License is to make a manual, textbook, or other
 functional and useful document "free" in the sense of freedom: to
@@ -32,7 +30,7 @@ whether it is published as a printed book.  We recommend this License
 principally for works whose purpose is instruction or reference.
 
 
-1. APPLICABILITY AND DEFINITIONS
+### 1. APPLICABILITY AND DEFINITIONS
 
 This License applies to any manual or other work, in any medium, that
 contains a notice placed by the copyright holder saying it can be
@@ -121,7 +119,7 @@ License, but only as regards disclaiming warranties: any other
 implication that these Warranty Disclaimers may have is void and has
 no effect on the meaning of this License.
 
-2. VERBATIM COPYING
+### 2. VERBATIM COPYING
 
 You may copy and distribute the Document in any medium, either
 commercially or noncommercially, provided that this License, the
@@ -137,7 +135,7 @@ You may also lend copies, under the same conditions stated above, and
 you may publicly display copies.
 
 
-3. COPYING IN QUANTITY
+### 3. COPYING IN QUANTITY
 
 If you publish printed copies (or copies in media that commonly have
 printed covers) of the Document, numbering more than 100, and the
@@ -176,7 +174,7 @@ give them a chance to provide you with an updated version of the
 Document.
 
 
-4. MODIFICATIONS
+### 4. MODIFICATIONS
 
 You may copy and distribute a Modified Version of the Document under
 the conditions of sections 2 and 3 above, provided that you release
@@ -185,53 +183,53 @@ Version filling the role of the Document, thus licensing distribution
 and modification of the Modified Version to whoever possesses a copy
 of it.  In addition, you must do these things in the Modified Version:
 
-A. Use in the Title Page (and on the covers, if any) a title distinct
+* **A.** Use in the Title Page (and on the covers, if any) a title distinct
    from that of the Document, and from those of previous versions
    (which should, if there were any, be listed in the History section
    of the Document).  You may use the same title as a previous version
    if the original publisher of that version gives permission.
-B. List on the Title Page, as authors, one or more persons or entities
+* **B.** List on the Title Page, as authors, one or more persons or entities
    responsible for authorship of the modifications in the Modified
    Version, together with at least five of the principal authors of the
    Document (all of its principal authors, if it has fewer than five),
    unless they release you from this requirement.
-C. State on the Title page the name of the publisher of the
+* **C.** State on the Title page the name of the publisher of the
    Modified Version, as the publisher.
-D. Preserve all the copyright notices of the Document.
-E. Add an appropriate copyright notice for your modifications
+* **D.** Preserve all the copyright notices of the Document.
+* **E.** Add an appropriate copyright notice for your modifications
    adjacent to the other copyright notices.
-F. Include, immediately after the copyright notices, a license notice
+* **F.** Include, immediately after the copyright notices, a license notice
    giving the public permission to use the Modified Version under the
    terms of this License, in the form shown in the Addendum below.
-G. Preserve in that license notice the full lists of Invariant Sections
+* **G.** Preserve in that license notice the full lists of Invariant Sections
    and required Cover Texts given in the Document's license notice.
-H. Include an unaltered copy of this License.
-I. Preserve the section Entitled "History", Preserve its Title, and add
+* **H.** Include an unaltered copy of this License.
+* **I.** Preserve the section Entitled "History", Preserve its Title, and add
    to it an item stating at least the title, year, new authors, and
    publisher of the Modified Version as given on the Title Page.  If
    there is no section Entitled "History" in the Document, create one
    stating the title, year, authors, and publisher of the Document as
    given on its Title Page, then add an item describing the Modified
    Version as stated in the previous sentence.
-J. Preserve the network location, if any, given in the Document for
+* **J.** Preserve the network location, if any, given in the Document for
    public access to a Transparent copy of the Document, and likewise
    the network locations given in the Document for previous versions
    it was based on.  These may be placed in the "History" section.
    You may omit a network location for a work that was published at
    least four years before the Document itself, or if the original
    publisher of the version it refers to gives permission.
-K. For any section Entitled "Acknowledgements" or "Dedications",
+* **K.** For any section Entitled "Acknowledgements" or "Dedications",
    Preserve the Title of the section, and preserve in the section all
    the substance and tone of each of the contributor acknowledgements
    and/or dedications given therein.
-L. Preserve all the Invariant Sections of the Document,
+* **L.** Preserve all the Invariant Sections of the Document,
    unaltered in their text and in their titles.  Section numbers
    or the equivalent are not considered part of the section titles.
-M. Delete any section Entitled "Endorsements".  Such a section
+* **M.** Delete any section Entitled "Endorsements".  Such a section
    may not be included in the Modified Version.
-N. Do not retitle any existing section to be Entitled "Endorsements"
+* **N.** Do not retitle any existing section to be Entitled "Endorsements"
    or to conflict in title with any Invariant Section.
-O. Preserve any Warranty Disclaimers.
+* **O.** Preserve any Warranty Disclaimers.
 
 If the Modified Version includes new front-matter sections or
 appendices that qualify as Secondary Sections and contain no material
@@ -261,7 +259,7 @@ give permission to use their names for publicity for or to assert or
 imply endorsement of any Modified Version.
 
 
-5. COMBINING DOCUMENTS
+### 5. COMBINING DOCUMENTS
 
 You may combine the Document with other documents released under this
 License, under the terms defined in section 4 above for modified
@@ -286,7 +284,7 @@ and any sections Entitled "Dedications".  You must delete all sections
 Entitled "Endorsements".
 
 
-6. COLLECTIONS OF DOCUMENTS
+### 6. COLLECTIONS OF DOCUMENTS
 
 You may make a collection consisting of the Document and other
 documents released under this License, and replace the individual
@@ -302,7 +300,7 @@ License in all other respects regarding verbatim copying of that
 document.
 
 
-7. AGGREGATION WITH INDEPENDENT WORKS
+### 7. AGGREGATION WITH INDEPENDENT WORKS
 
 A compilation of the Document or its derivatives with other separate
 and independent documents or works, in or on a volume of a storage or
@@ -322,7 +320,7 @@ Otherwise they must appear on printed covers that bracket the whole
 aggregate.
 
 
-8. TRANSLATION
+### 8. TRANSLATION
 
 Translation is considered a kind of modification, so you may
 distribute translations of the Document under the terms of section 4.
@@ -343,7 +341,7 @@ its Title (section 1) will typically require changing the actual
 title.
 
 
-9. TERMINATION
+### 9. TERMINATION
 
 You may not copy, modify, sublicense, or distribute the Document
 except as expressly provided under this License.  Any attempt
@@ -371,7 +369,7 @@ reinstated, receipt of a copy of some or all of the same material does
 not give you any rights to use it.
 
 
-10. FUTURE REVISIONS OF THIS LICENSE
+### 10. FUTURE REVISIONS OF THIS LICENSE
 
 The Free Software Foundation may publish new, revised versions of the
 GNU Free Documentation License from time to time.  Such new versions
@@ -392,7 +390,7 @@ License can be used, that proxy's public statement of acceptance of a
 version permanently authorizes you to choose that version for the
 Document.
 
-11. RELICENSING
+### 11. RELICENSING
 
 "Massive Multiauthor Collaboration Site" (or "MMC Site") means any
 World Wide Web server that publishes copyrightable works and also
@@ -421,7 +419,7 @@ under CC-BY-SA on the same site at any time before August 1, 2009,
 provided the MMC is eligible for relicensing.
 
 
-ADDENDUM: How to use this License for your documents
+### ADDENDUM: How to use this License for your documents
 
 To use this License in a document you have written, include a copy of
 the License in the document and put the following copyright and
