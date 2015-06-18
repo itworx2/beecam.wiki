@@ -34,25 +34,40 @@ As [Bakiza](Personas#bakiza), I want to search for the best (cheapest) price of 
 As [Bakiza](Personas#bakiza), I want to submit the price of a certain product I found in a certain store so that other visitor can benefit from this price while searching for best (cheapest) price.
 
 ## E-003 Verify a Price
-as [Gom3a](Personas#gom3a), I want to verify prices submitted by others so that other users can be assured that product prices are correct.
+As [Gom3a](Personas#gom3a), I want to verify prices submitted by others so that other users can be assured that product prices are correct.
 
 --------------------------------------------------------------------------------
 
 # Stories
 ## S-001 Select Search Area
 As [Bakiza](Personas#bakiza), I want to select an area on a map so that I can search for a product with best (cheapest) price in this area. 
+### Acceptance Criteria
+- There is a map in the page.
+- The user is able to drag the map to find an area.
+- The user is able to zoom in and out of the map.
+- The user is able to click to select a location (latitude and longitude)
 
 ## S-002 Find all Product by Name in Selected Search Area
 As [Bakiza](Personas#bakiza), I want to find all product containing some text in their name so that I can select one of them to see its best (cheapest) price and its store location in the selected search area.
+### Acceptance Criteria
+- The user is able to enter a product name (in an auto-complete text box).
+- The user is able to get results relevant (contains the product name) to his search in the selected search area.
+- Only top (relevant) 10 results are displayed.
 
 ## S-003 Select a Product by Name in Selected Search Area
 As [Bakiza](Personas#bakiza), I want to select a product from the products returned from [S-002 Find all Product by Name in Selected Search Area](#s-002-find-all-product-by-name-in-selected-search-area) so that I can see its best (cheapest) price and its store location in the selected search area.
+### Acceptance Criteria
+- The user is able to select a product from the products returned from [S-002 Find all Product by Name in Selected Search Area](#s-002-find-all-product-by-name-in-selected-search-area).
 
 ## S-004 Select a Product by Barcode in Selected Search Area
 As [Bakiza](Personas#bakiza), I want to select a product using its [barcode](http://en.wikipedia.org/wiki/Barcode) especially [UPC-A](http://en.wikipedia.org/wiki/Universal_Product_Code) so that I can see its best (cheapest) price and its store location in the selected search area.
 
 ## S-005 View Store Location of Selected Product 
 As [Bakiza](Personas#bakiza), I want to see the store location of the selected product and its price on a map so that I can go to the store and buy the product.
+### Acceptance Criteria
+- The user is able to see the best (cheapest) store for the selected product in the selected area.
+- The user is able to see the store information.
+- The user is able to see the product information.
 
 ## S-006 Select Store
 As [Bakiza](Personas#bakiza), I want to select a store on a map so that I can submit a new price for a product I found in that store.
